@@ -1,0 +1,8 @@
+- Application Level
+app.use(middleware) 
+- Route Level
+- Api Level
+app.[method](path, [middl1, middle2, ...], function)
+
+request -> middleware -> next -> api
+request -> middleware -> rerturn response (res) -> stop
